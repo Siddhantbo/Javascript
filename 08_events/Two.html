@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body>
+    <h1>Siddhant</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+   /*const saySiddhant = function()
+   {
+     console.log("siddhant");
+   };*/
+   const changeText = function()
+   {
+    document.querySelector('h1').innerHTML="Borhade"
+   }
+//setTimeout(saySiddhant,2000)
+const changeMe=setTimeout(changeText,1000);
+
+document.getElementById('stop').addEventListener('click',function()
+{
+   clearTimeout(changeMe)
+   console.log("stopped");
+})
+
+/*setTimeout:Executes a function once after a delay.
+  setInterval:Executes a function repeatedly at fixed intervals
+*/
+</script>
+</html>

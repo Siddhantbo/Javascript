@@ -1,0 +1,1 @@
+console.log(scoreOne.toString().length);

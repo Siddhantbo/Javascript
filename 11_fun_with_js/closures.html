@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closures</title>
+</head>
+<body style="background: #000;">
+    <button id="orange">Orange</button>
+    <button id="green">Green</button>
+    <script>
+       /* function outer()
+        {
+            let username = "siddhant"
+            function inner()
+            {
+                console.log("inner ", username)   //this is called lexical scoping
+            }
+            inner()         // //Lexical scoping means a function can access variables defined in its outer (parent) scope
+        } 
+        outer()
+       // console.log(username);
+        //console.log('TOO Outer', username)*/
+
+        //now what is closures?
+        /* function makeFunc()
+         {
+            const name = "Siddhant";
+            function displayName()
+            {
+                console.log(name);
+            }
+            return displayName;  //it returns lexical scope of displayName not scope lexical scope means it return scope of displayname as well as it's parent element called makefun
+         }   
+
+         const myFunc = makeFunc();
+         myFunc();*/
+
+         //practical example
+        /* document.getElementById("orange").onclick = function()
+            {
+                document.body.style.backgroundColor = `orange`
+            }
+        document.getElementById("green").onclick = function()
+        {
+            document.body.style.backgroundColor = `green`
+        }*/
+
+       function clickHandler(color)
+        {
+            //document.body.style.backgroundColor = `${color}`
+            return function()
+            {
+                 document.body.style.backgroundColor = `${color}`
+            }
+        }
+
+        document.getElementById('orange').onclick = clickHandler("orange")
+        document.getElementById('green').onclick = clickHandler("green")
+         
+
+    </script>
+</body>
+</html>

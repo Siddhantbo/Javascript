@@ -1,0 +1,55 @@
+promises are the objects:
+what is promises?
+jo bhi task usko diya he vo abhi ke abhi complete nhi hoga par queue me laga rahega
+
+promises object represents the eventual completion or failure of an asynchronous operation and its resulting value
+1 Pending: The operation has not yet completed.
+2 Fulfilled: The operation completed successfully.
+3 Rejected: The operation failed.
+
+
+we can not access file directly by program we can access file through kernal 
+
+What is asynchronous task in js?
+An asynchronous task in JavaScript is an operation that
+runs in the background and doesn't block the execution of the main program.
+
+How Async Tasks Work?
+JavaScript uses the event loop to handle asynchronous tasks. Here's the basic process:
+
+The async task is initiated.
+The task is sent to the background (e.g., fetching data).
+When the task is complete, the result is sent back to the main thread for further processing.
+
+
+Q why finally is used in promises?
+In JavaScript, finally is used with Promises to execute code after a
+ try...catch block or a .then()/.catch() chain, regardless
+ of whether the Promise was fulfilled or rejected. 
+ It's typically used for cleanup task
+
+Q what is Fetch?
+Fetch is method which starts the process of fetching resource
+from the network returning the promise.
+
+The fetch() function works differently from some other HTTP request methods because 
+it only rejects the promise for actual network errors, 
+like when the internet is disconnected or the URL can't be reached.
+However, if the server responds with an HTTP error, like 404 
+(Not Found) or 500 (Server Error), the promise does not reject. 
+Instead, fetch() considers the request successful from a technical standpoint 
+because the server responded, even if the response is an error.
+
+
+
+//In JavaScript, tasks are handled in two types of queues as part of the event loop: 
+the microtask queue and the macrotask queue.These queues determine the order in which asynchronous operations are executed.
+1 Microtask Queue:
+Purpose: Handles tasks that are high-priority and need to be executed immediately after the currently executing code finishes.
+Examples:
+Promises (.then, catch, finally)
+2 Macrotask Queue
+Purpose: Handles lower-priority tasks or operations that can be delayed slightly.
+Examples:
+setTimeout
+setInterval

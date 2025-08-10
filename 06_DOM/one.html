@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color: black; color: white;">
+    <div class="parent">
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thrusday</div>
+    </div>
+<script>
+    const parent = document.querySelector('.parent');
+    console.log(parent)
+    console.log(parent.children)  //we get html collection in html collection we can not use foreach loop
+    console.log(parent.children[0].innerHTML)
+    for (let index = 0; index < parent.children.length; index++) {
+        console.log(parent.children[index].innerHTML);   
+    }
+    parent.children[1].style.color = "orange"
+    parent.children[0].style.color = "Red";
+    /*console.log(parent.firstElementChild);
+    console.log(parent.lastElementChild);*/
+  
+
+    const dayOne = document.querySelector('.day')
+    console.log(dayOne);
+   console.log(dayOne.parentElement);
+    console.log(dayOne.nextElementSibling); 
+   
+   console.log("Nodes:", parent.childNodes);
+
+/*How to convert to array?
+1)Array.from: is used to create new Array instance from an array-like or iterable object(NodeList, and HTMLCollection.).
+2)Using Spread operator 
+*/
+   /*
+   innerText: Shows only the visible text inside an element (ignores HTML tags).
+  textContent: Shows all the text inside an element, including hidden text (like inside comments or scripts).
+  innerHTML: Shows or sets the entire HTML inside an element, including tags and everything*/
+</script>
+</body>
+</html>
+

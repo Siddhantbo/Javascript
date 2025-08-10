@@ -1,0 +1,15 @@
+const myNumbers = [1,2,3,4,5,6,7,8,9,10]
+
+/*const result= myNumbers.map((num)=>num+10) //Map:modifies or transforms the items and returns the changed values
+                                             //Does not change the original array.
+                                               //Returns a new array with modified items.
+console.log(result)*/
+
+//chaining
+
+/*const newNums = myNumbers
+                         .map((num)=> num*10)
+                         .map((num)=>num+1)
+                         .filter((num) => num>=40)
+
+console.log(newNums)*/

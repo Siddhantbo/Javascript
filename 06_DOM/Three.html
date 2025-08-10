@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background:black; color:white">
+     <ul class="language">
+        <li>JavaScript</li>
+     </ul>
+</body>
+<script>
+    function addLanguage(langName){
+        const li= document.createElement('li');
+        li.innerHTML=`${langName}`  //whole DOM tree needs to traverse at each time because of innerHTML
+        document.querySelector('.language').appendChild(li)
+    }
+    addLanguage("Python")
+    addLanguage("TypeScript")
+    addLanguage("c++")
+    //another solution for this problem
+    function addoptiLanguage(langName)
+    {
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(langName)) // no need to traverse whole tree
+        document.querySelector('.language').appendChild(li)
+    }
+    addoptiLanguage("Golang")
+
+    //Edit
+    const secondLang = document.querySelector("li:nth-child(2)")
+    //secondLang.innerHTML = "Mojo"
+    const newli = document.createElement('li')
+    newli.textContent = "Mojo"
+    secondLang.replaceWith(newli)
+
+    //edit
+    const firstLang = document.querySelector("li:first-child")
+    firstLang.outerHTML = '<li>TypeScript</li>'
+
+  /*  //remove
+    const lastLang =  document.querySelector('li:last-child')
+    lastLang.remove()*/
+</script>
+</html>
